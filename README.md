@@ -17,23 +17,23 @@ I've learned this is called BCD: Binary Coded Decimal.<p>
 
 Public:<p>
 
-ObjectName.{Seconds, Minutes, Hours, Weekday, Month, Date, Year} returns whole
+<tt>ObjectName.{Seconds, Minutes, Hours, Weekday, Month, Date, Year}</tt> returns whole
 number value.<p>
 
-ObjectName.Dati[0][7] : Fragmented numbering / Binary Coded Decimal<p>
+<tt>ObjectName.Dati[0][7]</tt> : Fragmented numbering / Binary Coded Decimal<p>
 
-ObjectName.Dati[1][7] : Whole numberings<p>
+<tt>ObjectName.Dati[1][7]</tt> : Whole numberings<p>
 
-ObjectName.SetTime() : Sets time from what's in local memory<br>
+<tt>ObjectName.SetTime()</tt> : Sets time from what's in local memory<br>
 A boolean argument of 1 reset clock, default is 0<p>
 
-ObjectName.GetTime() : Get time from RTC & places in memory<p>
+<tt>ObjectName.GetTime()</tt> : Get time from RTC & places in memory<p>
 
-ObjectName.TimeCycling() : Checks to see if the clock is ticking away & if not
+<tt>ObjectName.TimeCycling()</tt> : Checks to see if the clock is ticking away & if not
 sets it. & returns 1 if it was<p>
 
-ObjectName.MaxDaTi[0][7] : Returns Biggest Fragmented able to be in that time<p>
+<tt>ObjectName.MaxDaTi[0][7]</tt> : Returns Biggest Fragmented able to be in that time<p>
 
-ObjectName.MaxDaTi[1][7] : Returns Biggest whole able to be in that time<p>
+<tt>ObjectName.MaxDaTi[1][7]</tt> : Returns Biggest whole able to be in that time<p>
 
-ObjectName.MinDaTi[7] : Returns smallest value in that time<p>
+<tt>ObjectName.MinDaTi[7]</tt> : Returns smallest value in that time<p>
